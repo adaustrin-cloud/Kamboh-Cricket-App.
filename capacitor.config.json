@@ -1,0 +1,10 @@
+{
+  "appId": "com.kamboh.cricket.tournament",
+  "appName": "Kamboh Cricket Tournament",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#176b78",
+  "android": {
+    "allowMixedContent": false
+  }
+}
